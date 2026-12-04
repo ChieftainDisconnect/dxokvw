@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "tradu-marketplace",
+  "description": "Market data plugins for Claude Code -- stock and crypto scanners, technical analysis, SEC filings, and macro indicators from free APIs",
+  "owner": {
+    "name": "Yordan Yordanov"
+  },
+  "plugins": [
+    {
+      "name": "stock-scanner",
+      "source": "./",
+      "description": "Stock and crypto market data for Claude Code -- technical indicators, news, filings, fundamentals, and crypto metrics from free APIs",
+      "category": "data"
+    }
+  ]
+}
